@@ -46,3 +46,6 @@ napri_start.py and run it with:
 Or simply start the napari version that was just installed into your environment, e.g. again using the conda prompt:  
 
     napari 
+
+## Other installation methods
+... will follow with the release version ... 
