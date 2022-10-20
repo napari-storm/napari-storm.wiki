@@ -5,5 +5,5 @@ Here you can find further information on
 - [[how to install napari-storm]]
 - [[how to import data using napari-storm]]
 - [[what can you do with napari-storm]] 
-- future roadmap
-- how can you contribute to napari-storm 
+- future roadmap (soon)
+- how can you contribute to napari-storm (soon)
